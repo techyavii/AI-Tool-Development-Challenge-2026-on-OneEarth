@@ -14,7 +14,7 @@ const Navigation = () => {
 
   const resourcesItems = [
     { name: "Timeline", href: "/timeline" },
-    { name: "challenge Themes", href: "/themes" },
+    { name: "Challenge Themes", href: "/themes" },
     { name: "Eligibility Criteria", href: "/eligibility" },
     { name: "Challenge Requirements", href: "/challenge-requirements" },
     { name: "Judging Criteria", href: "/judging-criteria" },
@@ -125,15 +125,15 @@ const Navigation = () => {
               <Button
                 variant="earth"
                 size="sm"
-                onClick={() => window.open("https://forms.gle/7mTSR8f8cvyeuQvU6", "_blank")}
-                disabled
+                onClick={() => window.open("https://forms.gle/9SNZWetSBQLv4Bbp6", "_blank")}
+                // disabled
                 className="opacity-60 cursor-not-allowed"
               >
                 Register Now
               </Button>
-              <div className="absolute -top-2 -right-2 bg-red-500 text-white font-bold px-2 py-0.5 rounded-full shadow-lg text-xs animate-pulse">
+              {/* <div className="absolute -top-2 -right-2 bg-red-500 text-white font-bold px-2 py-0.5 rounded-full shadow-lg text-xs animate-pulse">
                 Closed
-              </div>
+              </div> */}
             </div>
           </div>
 
@@ -204,16 +204,16 @@ const Navigation = () => {
                     variant="earth"
                     size="sm"
                     className="w-full "
-                     onClick={() => window.open("https://forms.gle/7mTSR8f8cvyeuQvU6", "_blank")}
+                     onClick={() => window.open("https://forms.gle/9SNZWetSBQLv4Bbp6", "_blank")}
 
-                    opacity-60 cursor-not-allowed
-                    disabled
+                    // opacity-60 cursor-not-allowed
+                    // disabled
                   >
                     Register Now
                   </Button>
-                  <div className="absolute -top-2 -right-2 bg-red-500 text-white font-bold px-2 py-0.5 rounded-full shadow-lg text-xs animate-pulse">
+                  {/* <div className="absolute -top-2 -right-2 bg-red-500 text-white font-bold px-2 py-0.5 rounded-full shadow-lg text-xs animate-pulse">
                     Closed
-                  </div>
+                  </div> */}
                 </div>
               </div>
             </div>
