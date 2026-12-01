@@ -127,7 +127,7 @@ const Navigation = () => {
                 size="sm"
                 onClick={() => window.open("https://forms.gle/9SNZWetSBQLv4Bbp6", "_blank")}
                 // disabled
-                className="opacity-60 cursor-not-allowed"
+                // className="opacity-60 cursor-not-allowed"
               >
                 Register Now
               </Button>
